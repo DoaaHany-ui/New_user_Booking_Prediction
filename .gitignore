@@ -1,5 +1,2 @@
 Raw data/*.csv
-Cleaned Data/*.csv
-Cleaned Data/*.joblib
-!Cleaned Data/data_audit_summary.csv
 .ipynb_checkpoints/
