@@ -1,0 +1,17 @@
+,dtype,train_missing_cnt,train_missing_%,test_missing_%,train_unknown_cnt,test_unknown_cnt,train_n_unique
+id,str,0,0.0,0.0,0,0,213451
+date_account_created,str,0,0.0,0.0,0,0,1634
+timestamp_first_active,int64,0,0.0,0.0,0,0,213451
+date_first_booking,str,124543,58.35,100.0,0,0,1977
+gender,str,0,0.0,0.0,95688,33792,4
+age,float64,87990,41.22,46.5,0,0,128
+signup_method,str,0,0.0,0.0,0,0,3
+signup_flow,int64,0,0.0,0.0,0,0,17
+language,str,0,0.0,0.0,0,1,25
+affiliate_channel,str,0,0.0,0.0,0,0,8
+affiliate_provider,str,0,0.0,0.0,0,0,18
+first_affiliate_tracked,str,6065,2.84,0.03,0,0,8
+signup_app,str,0,0.0,0.0,0,0,4
+first_device_type,str,0,0.0,0.0,0,0,9
+first_browser,str,0,0.0,0.0,27266,17128,52
+country_destination,str,0,0.0,100.0,0,0,12
