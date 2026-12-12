@@ -1,0 +1,4 @@
+Class,Support,Precision,Recall,F1_Score
+NDF,18682,0.6771,0.8707,0.7618
+US,9357,0.4967,0.4244,0.4577
+Outside_US,3979,0.0,0.0,0.0

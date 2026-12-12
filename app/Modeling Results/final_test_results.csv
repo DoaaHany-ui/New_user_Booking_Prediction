@@ -1,0 +1,2 @@
+Model,CV_Mean_Weighted_F1,Test_Accuracy,Test_Weighted_F1,Test_Macro_F1,Final_Fit_Seconds,Selected_Parameters
+Random Forest,0.5792868864938333,0.6320819539009307,0.5782754437983806,0.4065101893186927,36.84,"{'max_depth': 18, 'min_samples_leaf': 5, 'n_estimators': 100}"

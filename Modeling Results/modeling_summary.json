@@ -1,0 +1,28 @@
+{
+    "target_column": "country_destination",
+    "target_grouping": {
+        "US": "US",
+        "NDF": "NDF",
+        "all_other_destinations": "Outside_US"
+    },
+    "test_size": 0.15,
+    "cv_folds": 3,
+    "selection_metric": "Mean 3-Fold Weighted F1",
+    "selected_model": "Random Forest",
+    "selected_parameters": {
+        "max_depth": 18,
+        "min_samples_leaf": 5,
+        "n_estimators": 100
+    },
+    "cv_mean_weighted_f1": 0.5792868864938333,
+    "test_metrics": {
+        "Model": "Random Forest",
+        "CV_Mean_Weighted_F1": 0.5792868864938333,
+        "Test_Accuracy": 0.6320819539009307,
+        "Test_Weighted_F1": 0.5782754437983806,
+        "Test_Macro_F1": 0.4065101893186927,
+        "Final_Fit_Seconds": 36.84,
+        "Selected_Parameters": "{'max_depth': 18, 'min_samples_leaf': 5, 'n_estimators': 100}"
+    },
+    "outside_us_test_recall": 0.0
+}
