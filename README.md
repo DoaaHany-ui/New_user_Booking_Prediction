@@ -7,7 +7,7 @@ An end-to-end Machine Learning project and interactive **Streamlit** web applica
 ## 📌 Project Overview
 
 Customer booking behavior involves complex patterns across multiple features and potential outcomes. Instead of relying on a high-granularity 12-class setup, this project benchmarks and transitions to a structured **3-class classification formulation** (`baseline_12_vs_3_class_cv.csv`), significantly improving predictive stability, interpretability, and business usability.
-
+### To use our model , please visit this link: https://newuserbookingprediction-6wwnxjrrxnddxathlbg3qq.streamlit.app/
 ### Key Highlights
 - **End-to-End Pipeline:** Reproducible preprocessing (`preprocessor.joblib`), target label encoding (`label_encoder.joblib`), and inference using the best-performing trained classifier (`best_3class_booking_model.joblib`).
 - **Rigorous Validation & Tuning:** Evaluated multiple candidate algorithms using **3-Fold Cross-Validation** (`cv_3fold_model_comparison.csv`) and systematic hyperparameter optimization (`cv_3fold_tuning_results.csv`).
